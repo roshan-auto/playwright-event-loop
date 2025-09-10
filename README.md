@@ -46,8 +46,3 @@ tests/
 - Open `tests/02_multipleMicrotasks.spec.js`
 - Run `npm test`
 - Notice how *all* promise callbacks run before the timeout.
-
-## 🧩 Next Steps
-- Add failing tests that rely on `setTimeout(0)` to simulate flaky waits
-- Extend to Playwright UI examples with waits and retries
-- Link this repo with Async/Await labs in the article series
